@@ -3,7 +3,7 @@
 ```bash
 # vi /etc/opkg/base-feeds.conf
 ```
-Далее жмём i, чтобы войти в режим вставки (insert). Вводим следующие строки как в обычном редакторе:
+Далее жмём `i`, чтобы войти в режим вставки (insert). Вводим следующие строки как в обычном редакторе:
 ```
 src all     http://iotdk.intel.com/repos/1.1/iotdk/all
 src x86 http://iotdk.intel.com/repos/1.1/iotdk/x86
