@@ -1,4 +1,5 @@
 [Оригинал](https://github.com/w4ilun/edison-guides/wiki/Installing-Git-on-Intel-Edison)
+
 Чтобы поставить git необходимо сделать следующее:
 ```bash
 # vi /etc/opkg/base-feeds.conf
